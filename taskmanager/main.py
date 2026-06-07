@@ -14,12 +14,12 @@ app = FastAPI(
 A REST API for managing tasks with user authentication.
 
 ### Features
-- ✅ User Registration & Login
-- ✅ JWT Authentication
-- ✅ Create, Read, Update, Delete Tasks
-- ✅ Filter Tasks by Status & Priority
-- ✅ Search Tasks by Title
-- ✅ Pagination Support
+-  User Registration & Login
+- JWT Authentication
+- Create, Read, Update, Delete Tasks
+- Filter Tasks by Status & Priority
+- Search Tasks by Title
+- Pagination Support
 
 ### How to use
 1. Register a new account using **POST /api/auth/register**
